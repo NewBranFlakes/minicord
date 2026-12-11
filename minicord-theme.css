@@ -2,7 +2,7 @@
  * @name Minicord
  * @description Streamlines the Discord client by shrinking/minimizing various elements and interactables.
  * @author BranFlakes
- * @version 8.26.1
+ * @version 8.26.2
  * @invite
  * @website https://brannoneakles.webflow.io
  * @source https://github.com/NewBranFlakes/minicord
@@ -73,6 +73,16 @@
     opacity: 1 !important;
     transition: opacity var(--transition-speed) var(--transition-style) !important;
     transition-delay: var(--transition-delay-exit) !important;
+}
+
+.bar_3zSH5d > .leading_3zSH5d > .backForwardButtons_nS9Yqn,
+.bar_3zSH5d > .leading_3zSH5d > .backForwardButtons_nS9Yqn > .search_nS9Yqn {
+    padding: 0px !important;
+    margin: 0px !important;
+}
+
+.tabBar_lg7KTV {
+    background: var(--bg-overlay-1) !important;
 }
 
 /* Window top bar, window buttons */
@@ -184,7 +194,7 @@
     position: fixed !important;
     margin: 0px !important;
     left: 0px !important;
-    top: 98px !important;
+    top: 106px !important;
     right: 0px !important;
     border: 0px !important;
     transform: rotate(-90deg) !important;
@@ -2998,12 +3008,15 @@ div[style='height: 8px;'] {
     margin: 0px !important;
     height: 100% !important;
 }
-.dm_zln_tS .layout_TBNqol {
+.link_zln_tS .layout_TBNqol {
     gap: 0px !important;
     column-gap: 7px !important;
 }
 .dm_zln_tS .iconsContainer_zln_tS {
     padding: 0px !important;
+}
+.channel_zln_tS > .interactive_nl_k3a.linkButton_zln_tS {
+    margin-left: 4px !important;
 }
 
 /* DMs, user DM selection highlight */
@@ -4430,4 +4443,34 @@ span:has(> .reactionBtn_MmKct8) {
 
 .clickTrapContainer_VVADeK {
     pointer-events: none !important;
+}
+
+.tabBar_lg7KTV {
+    column-gap: 8px !important;
+}
+
+.tab_ve0N80 {
+    transition: max-width var(--transition-speed) var(--transition-style) !important;
+    transition-delay: var(--transition-delay-exit) !important;
+    background: none !important;
+    background-color: var(--background-secondary) !important;
+}
+.tab_ve0N80:hover {
+    background-color: var(--background-primary) !important;
+}
+.tab_ve0N80.tabActive_ve0N80 {
+    background: var(--bg-overlay-floating) !important;
+}
+
+.tab_ve0N80.tabPinned_ve0N80 {
+    max-width: 64px !important;
+    min-width: 0px !important;
+    transition-delay: var(--transition-delay-enter) !important;
+}
+
+.tab_ve0N80 .tabButton_ve0N80 {
+    padding: 0px !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+    margin: 0px !important;
 }
