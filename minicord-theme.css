@@ -2,7 +2,7 @@
  * @name Minicord
  * @description Streamlines the Discord client by shrinking/minimizing various elements and interactables.
  * @author BranFlakes
- * @version 8.26.2
+ * @version 8.26.3
  * @invite
  * @website https://brannoneakles.webflow.io
  * @source https://github.com/NewBranFlakes/minicord
@@ -48,6 +48,8 @@
     --modview-left-diff: calc(var(--modview-left-expanded) - var(--modview-left-shrunk));
 
     --emoticon-panel-width: 502px;
+
+    --server-bar-offset: 35px;
     
     --bg-overlay-1: var(--background-gradient-lowest);
     --bg-overlay-2: var(--background-gradient-lower);
@@ -194,7 +196,7 @@
     position: fixed !important;
     margin: 0px !important;
     left: 0px !important;
-    top: 106px !important;
+    top: calc(106px + var(--server-bar-offset)) !important;
     right: 0px !important;
     border: 0px !important;
     transform: rotate(-90deg) !important;
@@ -1630,7 +1632,7 @@ div[style='height: 8px;'] {
 .content_pog62O {
     width: 100% !important;
     overflow: hidden !important;
-    margin-top: 66px !important;
+    margin-top: calc(66px) !important;
     transition: margin-top var(--transition-speed) var(--transition-style) !important;
     transition-delay: var(--transition-delay-exit) !important;
 }
@@ -2437,7 +2439,7 @@ div[style='height: 8px;'] {
 /* Server members list */
 .container_86es0b {
     position: fixed !important;
-    height: calc(100% - 75px - 67px) !important;
+    height: calc(100% - 189px - 8px) !important;
     width: 256px !important;
     z-index: 3 !important;
     border: none !important;
@@ -2968,8 +2970,13 @@ div[style='height: 8px;'] {
     left: calc(100% - var(--dm-user-panel-width)) !important;
 }
 
+.channel_zln_tS.container_NKPmfZ {
+    max-width: none !important;
+}
+
 /* DMs, user DM */
 .dm_zln_tS {
+    max-width: none !important;
     border-radius: 8px !important;
     padding: 0px !important;
     margin: 0px !important;
@@ -3318,9 +3325,9 @@ div[style='height: 8px;'] {
 .vc-channeltabs-tab {
     padding: 0px !important;
     height: 35px !important;
-    width: auto !important;
-    max-width: none !important;
-    min-width: 36px !important;
+    /* width: auto !important; */
+    /* max-width: none !important; */
+    /* min-width: 36px !important; */
     margin: 0px !important;
     gap: 0px !important;
     border-style: solid !important;
@@ -3341,10 +3348,8 @@ div[style='height: 8px;'] {
     background-color: var(--background-primary-lighter) !important;
     transition-delay: var(--transition-delay-enter) !important;
 }
-.vc-channeltabs-tab.vc-channeltabs-tab-compact {
-    width: auto !important;
-    min-width: 36px !important;
-    max-width: none !important;
+.vc-channeltabs-tab.vc-channeltabs-tab-compact:not(:hover) {
+    max-width: 36px !important;
 }
 .vc-channeltabs-tab-resize-handle {
     background-color: var(--interactive-text-hover) !important;
