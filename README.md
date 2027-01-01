@@ -41,4 +41,4 @@ If you would rather have a local file on your device, then simply save the raw t
 > (Vencord has the handy "Open Themes Folder" button to help you navigate to the correct file location)
 
 ## Disclaimer
-This theme is mainly for my personal use, so expect sporatic and infrequent changes.
+This theme is mainly for my personal use, so expect sporadic and infrequent changes.
